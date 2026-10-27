@@ -1,0 +1,10 @@
+{
+ "best": 0.7846,
+ "epochs": 30,
+ "nparam": 718698,
+ "nch": 3,
+ "size": 32,
+ "ncls": 10,
+ "ntrain": 25000,
+ "ntest": 10000
+}
